@@ -1,0 +1,244 @@
+{
+  "camera" :
+  {
+    "position" : [0, 10, 0],
+    "rotation" : [0, 0, 1],
+    "fov" : 70
+  },
+  "sphere" :
+  {
+    "position" : [0, 20, 120],
+    "diameter" : 20,
+    "color" : [255, 255, 255],
+    "smoothness" : 1,
+    "refraction" : 1,
+    "reflectance" : 1
+  },
+    "sphere" :
+  {
+    "position" : [0, 20, -120],
+    "diameter" : 20,
+    "color" : [255, 255, 255],
+    "smoothness" : 1,
+    "refraction" : 1,
+    "reflectance" : 1
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, 120],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, 80],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, 40],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, 0],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, -40],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, -80],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [-20, 0, -120],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [20, 0, 120],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+    "cylinder" :
+  {
+    "position" : [20, 0, 80],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+    "cylinder" :
+  {
+    "position" : [20, 0, 40],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [20, 0, 0],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [20, 0, -40],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [20, 0, -80],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "cylinder" :
+  {
+    "position" : [20, 0, -120],
+    "rotation" : [0.0, 1, 0],
+    "diameter" : 10,
+    "height" : 200,
+    "color" : [255, 200, 200, 0],
+	"texture" : "textures/marble.xpm",
+    "bump_map" : "textures/marble_normal.xpm",
+    "smoothness" : 1,
+    "refraction" : 1.1,
+    "reflectance" : 0.02
+  },
+  "plane" :
+  {
+    "position" : [0, 0, 0],
+    "rotation" : [0.0, 1.0, 0.0],
+    "color" : [255, 150, 150, 225],
+	"texture" : "textures/brick.xpm",
+    "bump_map" : "textures/brick_normal.xpm",
+    "smoothness" : 0,
+    "reflectance" : 0
+  },
+  "light" :
+  {
+    "position" : [0, 70, 0],
+    "color" : [255, 255, 137],
+    "ratio" : 1,
+    "diameter" : 10
+  },
+  "light" :
+  {
+    "position" : [0, 70, 50],
+    "color" : [255, 255, 137],
+    "ratio" : 1,
+    "diameter" : 10
+  },
+   "light" :
+  {
+    "position" : [0, 70, -50],
+    "color" : [255, 255, 137],
+    "ratio" : 1,
+    "diameter" : 10
+  },
+  "ambient_light" :
+  {
+    "ratio" : 0.2,
+    "color" : [200, 200, 200]
+  }
+}
