@@ -7,7 +7,7 @@ A physically-based raytracer built from scratch in C.
 ## 🎨 Description
 
 
-Initially a standard school assignment, [@Logan_Martin](https://github.com/logan-martin-c)) and I pushed miniRT beyond the requirements to implement **advanced lighting** and material properties like **glass**, **soft shadows** and other **advanced material properties**. We wanted a project that we could be proud of.
+Initially a standard school assignment, [@Logan_Martin](https://github.com/logan-martin-c) and I pushed miniRT beyond the requirements to implement **advanced lighting** and material properties like **glass**, **soft shadows** and other **advanced material properties**. We wanted a project that we could be proud of.
 
 Just before we give you a detailed description of what our miniRT can do, enjoy some beautiful scenes it can render :
 
