@@ -1,6 +1,6 @@
 CC = cc
-CFLAGS += -Wall -Wextra -Werror -Wpedantic -Ofast -ffast-math
-DFLAGS += -g3 -D DEBUG=1 -Ofast -ffast-math
+CFLAGS += -Wall -Wextra -Werror -Wpedantic -Ofast -ffast-math -std=gnu17
+DFLAGS += -g3 -D DEBUG=1 -Ofast -ffast-math -std=gnu17
 
 LIBS += -lpthread -latomic
 
@@ -74,7 +74,7 @@ bonus : $(NAME)
 debug : $(DNAME)
 
 $(MLX) :
-	make -C $(MLX_DIR)
+	make -C $(MLX_DIR) CC="cc -std=gnu17"
 
 $(LIBFT) :
 	make -C $(LIBFT_DIR)
